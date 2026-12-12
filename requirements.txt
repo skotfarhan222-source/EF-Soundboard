@@ -1,0 +1,19 @@
+# EF-soundboard - Python Dependencies
+# Core lightweight GUI (Widgets only, no Electron/Chromium)
+PySide6-Essentials>=6.7.0,<7.0.0
+
+# Lightweight low-latency audio playback & streaming (MP3/WAV/OGG/FLAC via libsndfile)
+sounddevice>=0.5.0
+soundfile>=0.12.1
+numpy>=1.26.0
+
+# Event-driven global hotkeys (Windows WH_KEYBOARD_LL, zero CPU polling)
+pynput>=1.7.7
+
+# Lightweight audio-only YouTube streaming (no WebView, no thumbnails)
+yt-dlp>=2026.0.0
+av>=14.0.0
+
+# Build & resource benchmark tools
+pyinstaller>=6.10.0
+psutil>=6.0.0

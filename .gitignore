@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts & binaries
+build/
+dist/
+
+# Local runtime data & user sounds
+data/
+*.corrupt.json
+*.tmp
+*.log
+
+# Downloaded third-party installers (VB-CABLE / VoiceMeeter)
+installers/
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
